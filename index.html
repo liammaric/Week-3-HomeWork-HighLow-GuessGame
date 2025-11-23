@@ -1,0 +1,50 @@
+<!--HTML 5 Document Declaration -->
+<!DOCTYPE html>
+<!--HTML element tag the wraps the entire document and specifics the language for screen readers -->
+<html lang="en">
+    <!--Head element means the container for metadata about the webpage not visible to the user -->
+    <head>
+        <!--Meta tag to specify character encoding so things like special characters are displayed correctly -->
+        <meta charset="UTF-8">
+        <!--Meta tag to control the layout on mobile browsers and set the initial scale -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Title of the webpage in the browser -->
+        <title>High-Low Number Guessing Game</title>
+        <!-- Link to the external CSS file for styling -->
+        <link rel="stylesheet" href="assets/style.css">
+    </head>
+    <!-- Body element contains the content of the webpage that is visible to the user -->
+    <body>
+        <!--Main game container meant to hold all game elements and a semantic tag for the main page content -->
+        <main class="game-container">
+            <!--Semantic header tag for the game title and instructions -->
+            <header> 
+                <!--Main heading tag for the game title -->
+                <h1> 🎯 High-Low Number Guessing Game</h1>
+                <!--Paragraph tag for the game description -->
+                <p>Can you guess the number I'm thinking of between 1 and 100?</p>
+            </header>
+            <!--Instructions section for the game in a semantic element tag -->
+            <section class="instructions">
+                <!--Heading for the instructions -->
+                <h2> How to Play:</h2>
+                <!--Unordered list for the game instructions -->
+                <ul>
+                    <li>� I'll pick a random number between 1 and 100</li>
+                    <li>� You'll enter your guesses in dialog boxes</li>
+                    <li>💬 I'll tell you if your guess is too high, too low, or correct</li>
+                    <li>🎯 Try to guess the number in as few attempts as possible!</li>
+                </ul>   
+            </section>
+
+            <!--Game controls section for the start button -->
+            <section class="game-controls">
+                <button onclick="playHighLowGame()" class="start-button">
+                    🎮 Start Game
+                </button>
+            </section>
+
+        </main>
+        <script src="assets/script.js"></script>
+    </body>
+</html>

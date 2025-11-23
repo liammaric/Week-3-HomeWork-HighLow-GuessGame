@@ -1,0 +1,146 @@
+
+/* Reset default browser styles for all elements */
+* {
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+/* Style the body to have a gradient background and center content */
+body {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Main container for the game styling */
+.game-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Animation for fading in the game container */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Style the header section */
+header {
+    text-align:center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #667eea;
+}
+
+/* Style the main title */
+header h1 {
+    font-size: 2.5rem;
+    color: #667eea;
+    margin-bottom: 10;
+}
+
+/* style for the heading paragraph */
+header p {
+    font-size: 1.2rem;
+    color: #666;
+}
+
+/* Style each section of the game */
+section { 
+    margin-bottom: 30px;
+}
+
+/* Style section headings */
+section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #333;
+    border-left: 4px solid #667eea;
+    padding-left: 15px;
+}
+
+/* instructions styling for the unordered list */
+.instructions ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+/* instructions styling for list items */
+.instructions li {
+    background: #f8f9fa;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+    transition: transform 0.2s ease;
+}
+
+/* Hover effect for instruction list items */
+.instructions li:hover {
+    transform: translateX(5px);
+    background: #c3e3fa;
+}
+
+.game-controls {
+    text-align: center;
+    margin: 30px 0;
+}
+
+/* styling for the start Game button */
+.start-button {
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.25rem;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+    transition: all 0.3s ease;
+}
+
+.start-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+    background: linear-gradient(45deg, #764ba2, #667eea);
+}
+
+button:focus {
+    outline: 10px solid #ffd700;
+    outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+    .game-container{
+        margin: 10px;
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+
+    .start-button {
+        font-size: 1rem;
+        padding: 12px 25px;
+    }
+}
